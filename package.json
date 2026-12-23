@@ -1,0 +1,35 @@
+{
+  "name": "amsbilling-be",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AMS & SON billing backend - Express + MongoDB + WhatsApp Cloud API",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch-path=./src src/server.js",
+    "start": "node src/server.js",
+    "fonts": "node scripts/fetch-fonts.mjs",
+    "render:sample": "node scripts/render-sample.mjs",
+    "dev:db": "node scripts/dev-mongo.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "check:db": "node scripts/check-db.mjs",
+    "check:whatsapp": "node scripts/check-whatsapp.mjs",
+    "template:create": "node scripts/create-template.mjs",
+    "number:list": "node scripts/number.mjs list",
+    "number:register": "node scripts/number.mjs register"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.4.3"
+  }
+}
